@@ -1,0 +1,64 @@
+:root {
+  --bg: #070a10;
+  --panel: #111723;
+  --line: rgba(160, 190, 255, 0.18);
+  --text: #dfe6f2;
+  --muted: #8c9ab3;
+  --green: #6fdc7c;
+  --yellow: #ffd84a;
+  --pink: #ff8fc8;
+  --mono: ui-monospace, Menlo, Consolas, monospace;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+* { box-sizing: border-box; }
+html { background: var(--bg); }
+body {
+  margin: 0; color: var(--text); font: 17px/1.6 var(--sans);
+  background: linear-gradient(#141b2b, var(--bg) 420px) no-repeat, var(--bg);
+}
+a { color: var(--green); }
+.wrap { max-width: 860px; margin: 0 auto; padding: 0 16px; }
+
+header.site { padding: 40px 0 8px; }
+.logo { font: 700 30px/1 var(--mono); letter-spacing: 0.04em; color: var(--text); text-decoration: none; }
+.logo span { color: var(--yellow); }
+.tag { margin: 6px 0 0; color: var(--muted); font-family: var(--mono); font-size: 14px; }
+
+.game {
+  margin: 32px 0; background: var(--panel); border: 1px solid var(--line);
+  border-radius: 14px; overflow: hidden;
+}
+.game > img { display: block; width: 100%; height: auto; }
+.game .body { padding: 22px 24px 26px; }
+.game h2 { margin: 0; font: 700 34px/1.1 var(--mono); color: var(--green); }
+.game .sub { margin: 4px 0 16px; font-family: var(--mono); font-size: 14px; color: var(--pink); }
+.game ul { padding-left: 20px; margin: 14px 0; }
+.game li { margin: 4px 0; }
+
+.buttons { display: flex; flex-wrap: wrap; gap: 12px; margin: 20px 0 10px; }
+.btn {
+  display: inline-block; padding: 12px 20px; border-radius: 10px; text-decoration: none;
+  font: 700 16px var(--mono); color: #0b1208; background: var(--yellow);
+}
+.btn:hover { filter: brightness(1.08); }
+.note { color: var(--muted); font-size: 14px; margin: 6px 0 0; }
+
+.shots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 22px; }
+.shots img { width: 100%; height: auto; border-radius: 8px; border: 1px solid var(--line); display: block; }
+
+.page { padding: 8px 0 40px; }
+.page h1 { font: 700 28px/1.2 var(--mono); color: var(--green); }
+.page h2 { font: 700 19px/1.3 var(--mono); color: var(--yellow); margin-top: 30px; }
+
+footer.site {
+  border-top: 1px solid var(--line); margin-top: 40px; padding: 20px 0 40px;
+  color: var(--muted); font-size: 14px; display: flex; flex-wrap: wrap; gap: 8px 20px;
+}
+footer.site a { color: var(--muted); }
+
+@media (max-width: 520px) {
+  header.site { padding-top: 28px; }
+  .game .body { padding: 18px 16px 22px; }
+  .game h2 { font-size: 28px; }
+  .shots { gap: 6px; }
+}

@@ -1,0 +1,3 @@
+# app-ads.txt for NoFoe apps.
+# Once the AdMob account exists, add the line AdMob gives you here, for example:
+# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
