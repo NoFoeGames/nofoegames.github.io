@@ -1,0 +1,5 @@
+# All search engines may index the whole site
+User-agent: *
+Allow: /
+
+Sitemap: https://nofoegames.github.io/sitemap.xml

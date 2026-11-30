@@ -7,6 +7,7 @@ The website for games by NoFoe, published with GitHub Pages at https://nofoegame
 | `index.html`, `style.css` | Home page |
 | `g4v1n/` | G4V1N, playable in the browser and installable as an app (PWA) |
 | `privacy.html` | Privacy policy for the site and all games (linked from app store listings) |
+| `sitemap.xml`, `robots.txt` | Tell search engines which pages exist. Add new pages to the sitemap |
 | `app-ads.txt` | Ad network verification for the phone apps (fill in once AdMob is set up) |
 | `img/` | Cover art and screenshots |
 
